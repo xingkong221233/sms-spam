@@ -1,0 +1,31 @@
+{
+  "model": "cnn_weighted",
+  "params": 818102,
+  "best_epoch": 10,
+  "weighted": true,
+  "config": {
+    "model": "cnn",
+    "epochs": 15,
+    "batch_size": 64,
+    "lr": 0.001,
+    "max_len": 64,
+    "emb_dim": 100,
+    "num_filters": 100,
+    "hidden_dim": 128,
+    "dropout": 0.5,
+    "min_freq": 1,
+    "patience": 3,
+    "weighted": true,
+    "seed": 42,
+    "tag": "cnn_weighted"
+  },
+  "accuracy": 0.9825581395348837,
+  "precision": 0.9365079365079365,
+  "recall": 0.921875,
+  "f1": 0.9291338582677166,
+  "roc_auc": 0.9949875553097345,
+  "tn": 448,
+  "fp": 4,
+  "fn": 5,
+  "tp": 59
+}

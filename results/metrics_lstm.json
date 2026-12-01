@@ -1,0 +1,31 @@
+{
+  "model": "lstm",
+  "params": 933746,
+  "best_epoch": 5,
+  "weighted": false,
+  "config": {
+    "model": "lstm",
+    "epochs": 15,
+    "batch_size": 64,
+    "lr": 0.001,
+    "max_len": 64,
+    "emb_dim": 100,
+    "num_filters": 100,
+    "hidden_dim": 128,
+    "dropout": 0.5,
+    "min_freq": 1,
+    "patience": 3,
+    "weighted": false,
+    "seed": 42,
+    "tag": null
+  },
+  "accuracy": 0.9922480620155039,
+  "precision": 0.96875,
+  "recall": 0.96875,
+  "f1": 0.96875,
+  "roc_auc": 0.9983752765486726,
+  "tn": 450,
+  "fp": 2,
+  "fn": 2,
+  "tp": 62
+}

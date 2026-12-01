@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+         ham     0.9846    0.9912    0.9879       452
+        spam     0.9344    0.8906    0.9120        64
+
+    accuracy                         0.9787       516
+   macro avg     0.9595    0.9409    0.9499       516
+weighted avg     0.9784    0.9787    0.9785       516

@@ -1,0 +1,15 @@
+{
+  "model": "TF-IDF + NaiveBayes (balanced)",
+  "balanced": true,
+  "train_seconds": 0.13,
+  "val_f1": 0.9167,
+  "accuracy": 0.9651162790697675,
+  "precision": 0.9423076923076923,
+  "recall": 0.765625,
+  "f1": 0.8448275862068966,
+  "roc_auc": 0.961456028761062,
+  "tn": 449,
+  "fp": 3,
+  "fn": 15,
+  "tp": 49
+}

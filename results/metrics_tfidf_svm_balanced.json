@@ -1,0 +1,15 @@
+{
+  "model": "TF-IDF + LinearSVC (balanced)",
+  "balanced": true,
+  "train_seconds": 0.15,
+  "val_f1": 0.9524,
+  "accuracy": 0.9864341085271318,
+  "precision": 0.9523809523809523,
+  "recall": 0.9375,
+  "f1": 0.9448818897637795,
+  "roc_auc": 0.9989283738938053,
+  "tn": 449,
+  "fp": 3,
+  "fn": 4,
+  "tp": 60
+}

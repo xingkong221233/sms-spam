@@ -1,0 +1,22 @@
+{
+  "raw_rows": 5574,
+  "duplicates_removed": 414,
+  "conflicting_labels_removed": 0,
+  "clean_rows": 5160,
+  "token_len_percentiles": {
+    "50": 12,
+    "90": 29,
+    "95": 32,
+    "99": 50
+  },
+  "class_counts": {
+    "ham": 4518,
+    "spam": 642
+  },
+  "train_size": 4128,
+  "train_spam_ratio": 0.1245,
+  "val_size": 516,
+  "val_spam_ratio": 0.124,
+  "test_size": 516,
+  "test_spam_ratio": 0.124
+}

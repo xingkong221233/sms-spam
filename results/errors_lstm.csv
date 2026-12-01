@@ -1,0 +1,5 @@
+text,label_id,pred,prob_spam,error_type
+"Save yourself the stress. If the person has a dorm account, just send your account details and the money will be sent to you.",0,1,0.7120892405509949,FP
+"SMS. ac JSco: Energy is high, but u may not know where 2channel it. 2day ur leadership skills r strong. Psychic? Reply ANS w/question. End? Reply END JSCO",1,0,0.0209828931838274,FN
+"Hi this is Amy, we will be sending you a free phone number in a couple of days, which will give you an access to all the adult parties...",1,0,0.08240102976560593,FN
+Dunno da next show aft 6 is 850. Toa payoh got 650.,0,1,0.683629035949707,FP
