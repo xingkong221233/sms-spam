@@ -323,8 +323,8 @@ def main():
 
     # ---------------- 8 代码链接 ----------------
     doc.add_heading("8 代码链接", level=1)
-    add_todo(doc, "填写 git 仓库链接，例如：https://github.com/<用户名>/sms-spam 。"
-                  "提交前请确认仓库包含 src/、requirements.txt、README.md（results/ 中的图表也建议一并提交）。")
+    add_p(doc, "代码仓库：https://github.com/xingkong221233/sms-spam")
+    add_p(doc, "仓库包含完整源代码（src/）、依赖清单（requirements.txt）、运行说明（README.md）与全部实验结果（results/）。")
     add_p(doc, "仓库结构：src/prepare_data.py（数据清洗与划分）、src/run_baselines.py（传统基线）、"
                "src/textcnn.py（模型定义）、src/train_nn.py（神经网络训练）、src/error_analysis.py（错误分析）、"
                "src/compare.py（结果汇总）、src/draw_models.py（结构图绘制）。")
